@@ -1,0 +1,15 @@
+{
+  "name": "hookreplay-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Joao Costa",
+  "bin": {
+    "hookreplay": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
